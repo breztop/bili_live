@@ -12,7 +12,11 @@ config_version=5
 
 config/name="bili_live"
 config/features=PackedStringArray("4.6", "Forward Plus")
-config/icon="uid://ds14vj2efxhdx"
+config/icon="uid://0i6rbj6ner66"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/bili_live/plugin.cfg")
 
 [physics]
 

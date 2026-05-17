@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ds14vj2efxhdx"
-path="res://.godot/imported/icon.png-487276ed1e3a0c39cad0279d744ee560.ctex"
+uid="uid://0i6rbj6ner66"
+path="res://.godot/imported/icon.png-232c197da9b93a145793dc07ac93f96e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://icon.png"
-dest_files=["res://.godot/imported/icon.png-487276ed1e3a0c39cad0279d744ee560.ctex"]
+source_file="res://addons/bili_live/icon.png"
+dest_files=["res://.godot/imported/icon.png-232c197da9b93a145793dc07ac93f96e.ctex"]
 
 [params]
 

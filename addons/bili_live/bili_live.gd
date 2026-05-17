@@ -1,22 +1,15 @@
 @tool
 extends EditorPlugin
 
-
-func _enable_plugin() -> void:
-	# Add autoloads here.
-	pass
-
-
-func _disable_plugin() -> void:
-	# Remove autoloads here.
-	pass
+const _CLIENT_SCRIPT := preload("res://addons/bili_live/core/bili_live_client.gd")
+const _CLIENT_ICON := preload("res://addons/bili_live/icon.png")
 
 
 func _enter_tree() -> void:
-	# Initialization of the plugin goes here.
-	pass
+	add_custom_type("BiliLiveClient", "Node", _CLIENT_SCRIPT, _CLIENT_ICON)
+	print("[BiliLive] 插件已加载")
 
 
 func _exit_tree() -> void:
-	# Clean-up of the plugin goes here.
-	pass
+	remove_custom_type("BiliLiveClient")
+	print("[BiliLive] 插件已卸载")
