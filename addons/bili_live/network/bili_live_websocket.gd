@@ -88,8 +88,8 @@ func _connect_and_auth(url: String, auth_body: String) -> bool:
 		# 让出帧, 但需要外部场景树才能 await；此处用 Engine.get_main_loop().process_frame
 		await Engine.get_main_loop().process_frame
 		_ws.poll()
-		elapsed += Engine.get_process_frames()  # rough approximation
-		if elapsed > timeout * Engine.get_frames_per_second():
+		elapsed += Engine.get_main_loop().root.get_process_delta_time()
+		if elapsed > timeout:
 			_logger.warn("ws连接超时: %s" % url)
 			_ws.close()
 			return false
