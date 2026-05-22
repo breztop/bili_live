@@ -46,6 +46,9 @@ For the full setup guide, see `addons/bili_live/start.md`.
 - Copy the `addons/bili_live/` directory into the target project's `addons/` folder.
 - Enable the plugin in Godot's plugin settings to use `BiliLiveClient` and `BiliLiveConfig`.
 
+## Video Tutorial
+- [BiliLive Plugin Introduction and Usage Tutorial](https://www.bilibili.com/video/BV1VALD6MEf5)
+
 ## Author
 
 - breztop - GitHub: [https://github.com/breztop](https://github.com/breztop)

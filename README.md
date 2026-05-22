@@ -40,6 +40,9 @@ Godot 插件：Bilibili 直播开放平台接入客户端。
 - 将 `addons/bili_live/` 目录复制到目标项目的 `addons/` 中即可使用。
 - 启用插件后，可直接添加 `BiliLiveClient` 自定义节点并绑定 `BiliLiveConfig`。
 
+## 视频讲解
+- [BiliLive 插件介绍与使用教程](https://www.bilibili.com/video/BV1VALD6MEf5)
+
 ## 作者
 
 - breztop - GitHub: [https://github.com/breztop](https://github.com/breztop)
